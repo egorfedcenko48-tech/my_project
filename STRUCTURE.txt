@@ -1,6 +1,7 @@
 my_project/
-├── main.py            # Основной код информационной системы (Flask)
-├── requirements.txt   # Список зависимостей (flask и др.)
+├── main.py            # Код ИС на Flask: CRUD + работа с SQLite
+├── contacts.db        # Файл базы данных SQLite (создаётся автоматически)
+├── requirements.txt   # Список зависимостей (flask)
 ├── README.md          # Документация кода и описание проекта
 ├── USER_GUIDE.md      # Руководство пользователя
 ├── STRUCTURE.txt      # Этот файл — структура проекта
